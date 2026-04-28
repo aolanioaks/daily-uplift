@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">project1</string>
+    <string name="title_activity_affirmation">AffirmationActivity</string>
+    <string name="title_activity_pink_button">PinkButton</string>
+</resources>
